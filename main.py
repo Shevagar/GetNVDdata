@@ -1,3 +1,6 @@
+# Copyright 2026 Shivani Agarwal
+# SPDX-License-Identifier: Apache-2.0
+
 import downloadcvedata
 import requests
 import json

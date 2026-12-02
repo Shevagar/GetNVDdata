@@ -13,3 +13,7 @@ You get the details of eachCVE in the form of individual json file and a new csv
 #issue
 Its a very basic code to download data 
 The code might crash for the CVEs that are rejected.
+
+## License
+
+Licensed under the Apache License, Version 2.0 (Apache-2.0). See [LICENSE](LICENSE) for details.
